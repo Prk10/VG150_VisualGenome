@@ -49,7 +49,4 @@ I have provided a Jupyter Notebook, **`Getting-Started.ipynb`**, to help you onb
 ### Prerequisites
 The images can be obtained from this link: https://homes.cs.washington.edu/~ranjay/visualgenome/api.html
 Download Part 1 and Part 2 from the link above.
-To run the notebook and use these files, you will need the actual images (VG_100K) and the following Python libraries:
-
-```bash
-pip install numpy h5py matplotlib pillow
+To run the notebook and use these files, you will need the actual images (VG_100K) and Python libraries used in the notebook.
