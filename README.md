@@ -1,4 +1,4 @@
-# VG150 Visual Genome: Scene Graph Generation Starter
+# VG150 Visual Genome
 
 Welcome to the **VG150 Visual Genome** repository. This repo provides the essential annotation files and preprocessed data splits required to work with the **VG150** benchmark, the standard dataset for Scene Graph Generation (SGG) tasks (consisting of the most frequent 150 object categories and 50 relationship predicates).
 
@@ -37,9 +37,9 @@ This file contains the structured scene graph data (objects, attributes, and rel
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
-We have provided a Jupyter Notebook, **`Getting-Started.ipynb`**, to help you onboard quickly.
+I have provided a Jupyter Notebook, **`Getting-Started.ipynb`**, to help you onboard quickly.
 
 ### What the Notebook does:
 1.  **Data Loading:** Demonstrates the correct way to load the `.h5` dataset file using `h5py` and parse the JSON dictionaries.
@@ -47,6 +47,8 @@ We have provided a Jupyter Notebook, **`Getting-Started.ipynb`**, to help you on
 3.  **Visualization:** Guides you through loading an image and overlaying the ground truth bounding boxes and relationship labels. This is critical for verifying that your image paths are set up correctly.
 
 ### Prerequisites
+The images can be obtained from this link: https://homes.cs.washington.edu/~ranjay/visualgenome/api.html
+Download Part 1 and Part 2 from the link above.
 To run the notebook and use these files, you will need the actual images (VG_100K) and the following Python libraries:
 
 ```bash
